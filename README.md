@@ -24,3 +24,5 @@ Hi, I'm Julia! I'm a 4th year Applied Mathematics student at UCSD. I enjoy creat
 ### Code Explanation: Nested If-Else (Wk7) (https://youtu.be/eQnzJAVsV6I)
 
 ### Code Explanation: Compound Conditionals (Wk8) (https://youtu.be/P1tS1ydSaw0)
+
+### Code Explanation: Creating Custom Blocks (Wk8) (https://youtu.be/81wcHL9qKAY)
