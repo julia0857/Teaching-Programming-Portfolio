@@ -26,3 +26,5 @@ Hi, I'm Julia! I'm a 4th year Applied Mathematics student at UCSD. I enjoy creat
 ### Code Explanation: Compound Conditionals (Wk8) (https://youtu.be/P1tS1ydSaw0)
 
 ### Code Explanation: Creating Custom Blocks (Wk8) (https://youtu.be/81wcHL9qKAY)
+
+### Code Explanation: Lists (Wk10) (https://youtu.be/8jGirmWODrM)
